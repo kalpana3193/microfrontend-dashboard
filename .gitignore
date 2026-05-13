@@ -1,0 +1,11 @@
+node_modules
+host-app/node_modules
+state-manager/node_modules
+weather-reporter/node_modules
+root-config/node_modules
+build
+dist
+.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
